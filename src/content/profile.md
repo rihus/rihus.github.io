@@ -10,9 +10,8 @@ affiliation: Center for Lung Analytics and Imaging Research (CLAIR), University 
 location: Birmingham, AL, USA
 email: riazhussain.phd@outlook.com
 
-# Replace public/images/profile-placeholder.svg with your photo
-# (e.g. public/images/riaz.jpg) and update the path here.
-photo: /images/profile-placeholder.svg
+# Square photo in public/images/ (at least 600×600 px).
+photo: /images/riaz.jpg
 photoAlt: Portrait of Riaz Hussain
 
 # The CV PDF lives in the public/ folder. To update it, replace the file

@@ -91,7 +91,6 @@ name, and update `cvUpdated:` in `profile.md`. If you use a different file name,
 
 ### Things still to fill in
 
-- Your photo (`photo:` in `src/content/profile.md`)
 - Optional figures for the research areas: add `image:`, `imageAlt:` and `imageCaption:` lines to a
   research area's `.md` file. Areas without an image are shown as text only.
 

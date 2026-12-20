@@ -19,4 +19,4 @@ cystic fibrosis receiving modulator therapy.
 
 At UAB I run ¹²⁹Xe ventilation, diffusion-weighted and gas-exchange imaging on Siemens
 clinical scanners, produce and quality-control the xenon doses, and set up imaging protocols
-for clinical trials and for STOP-PEDS, a multi-site study.
+for clinical trials and a multi-site study.

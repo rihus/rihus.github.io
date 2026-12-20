@@ -25,11 +25,3 @@
   links:
     - { label: Paper, url: "https://doi.org/10.1016/j.acra.2025.10.044" }
     - { label: mGLB analysis pipeline, url: "https://github.com/rihus/mGLB" }
-
-- id: stop-peds-protocol
-  name: STOP-PEDS multi-site MRI protocol
-  status: In progress at UAB
-  description: Setting up the MRI protocol for STOP-PEDS, a multi-site study, covering acquisition, image reconstruction and an analysis pipeline for ¹²⁹Xe calibration, dynamic spectroscopy, ventilation, diffusion and gas exchange, plus PREFUL proton imaging, with UTE to be added.
-  tags: [Clinical research, Multi-site protocol, ¹²⁹Xe MRI, PREFUL]
-  repo: ""
-  note: Study protocol, not a public repository
