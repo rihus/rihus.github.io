@@ -82,7 +82,7 @@ const honors = defineCollection({
   loader: yamlList('./src/content/honors.yaml'),
   schema: z.object({
     order: z.number(),
-    category: z.enum(['award', 'teaching', 'membership']),
+    category: z.enum(['award', 'teaching', 'service', 'membership']),
     years: z.string().optional(),
     title: z.string(),
     detail: z.string().optional(),
@@ -129,8 +129,8 @@ const research = defineCollection({
     title: z.string(),
     order: z.number(),
     summary: z.string(),
-    image: z.string(),
-    imageAlt: z.string(),
+    image: z.string().optional(), // leave out until you have a real figure
+    imageAlt: z.string().optional(),
     imageCaption: z.string().optional(),
   }),
 });
@@ -144,6 +144,7 @@ const projects = defineCollection({
     description: z.string(),
     tags: z.array(z.string()).default([]),
     repo: z.string().optional(), // leave empty while a repo is private
+    note: z.string().optional(), // shown instead of the repo button when repo is empty
     status: z.string().optional(),
     links: z.array(link).default([]),
   }),

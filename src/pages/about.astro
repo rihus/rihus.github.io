@@ -12,10 +12,11 @@ const education = await getOrdered('education');
 const honors = await getOrdered('honors');
 const awards = honors.filter((h) => h.data.category === 'award');
 const teaching = honors.filter((h) => h.data.category === 'teaching');
+const service = honors.filter((h) => h.data.category === 'service');
 const memberships = honors.filter((h) => h.data.category === 'membership');
 ---
 
-<Base title="About & Experience" description="Background, research positions, education and awards of Riaz Hussain, PhD — MRI physicist and research scientist.">
+<Base title="About & Experience" description="Background, experience, education and awards of Riaz Hussain, PhD, MRI physicist and research scientist.">
   <div class="container page">
     <h1>{about.data.title}</h1>
     <div class="prose"><Content /></div>
@@ -74,6 +75,14 @@ const memberships = honors.filter((h) => h.data.category === 'membership');
         <ul class="plain">
           {teaching.map((a) => <li><strong>{a.data.title}</strong>{a.data.years && <span class="muted"> · {a.data.years}</span>}{a.data.detail && <><br /><span class="muted">{a.data.detail}</span></>}</li>)}
         </ul>
+        {service.length > 0 && (
+          <>
+            <h2 id="service">Service</h2>
+            <ul class="plain">
+              {service.map((a) => <li><strong>{a.data.title}</strong>{a.data.years && <span class="muted"> · {a.data.years}</span>}{a.data.detail && <><br /><span class="muted">{a.data.detail}</span></>}</li>)}
+            </ul>
+          </>
+        )}
         <h2 id="memberships">Memberships</h2>
         <ul class="plain">
           {memberships.map((a) => <li>{a.data.title}</li>)}

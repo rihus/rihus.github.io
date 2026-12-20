@@ -6,12 +6,12 @@ import { getOrdered } from '../lib/content';
 const projects = await getOrdered('projects');
 ---
 
-<Base title="Projects" description="Software projects by Riaz Hussain, PhD: Pulseq starter sequences, a low-field MRI protocol translator, a xenon MRI lab operations app and an MRI montage tool.">
+<Base title="Projects" description="Projects by Riaz Hussain, PhD: XIPline for 129Xe MRI analysis, open-source ventilation defect analysis pipelines and a multi-site MRI study protocol.">
   <div class="container page">
     <h1>Projects</h1>
     <p class="page-intro">
-      Software I have built to support MRI research. Some repositories are private; links will be
-      added as they become public.
+      Open-source software I have built or co-developed for lung MRI research, with links to the
+      code and the papers that describe it, and a multi-site imaging protocol I am setting up now.
     </p>
     <div class="grid grid-2">
       {
@@ -29,7 +29,7 @@ const projects = await getOrdered('projects');
               {pr.data.repo ? (
                 <a class="btn" href={pr.data.repo} rel="noopener"><Icon name="github" />Repository</a>
               ) : (
-                <span class="muted private">Repository private / coming soon</span>
+                <span class="muted private">{pr.data.note ?? 'Repository private / coming soon'}</span>
               )}
               {pr.data.links.map((l) => (
                 <a class="btn" href={l.url} rel="noopener"><Icon name="external" />{l.label}</a>

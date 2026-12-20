@@ -4,8 +4,8 @@
 # Edit the values below. Text after "#" is a comment and is ignored.
 # ─────────────────────────────────────────────────────────────
 name: Riaz Hussain, PhD
-title: MRI Physicist / Research Scientist
-subtitle: Hyperpolarized ¹²⁹Xe lung MRI · Low-field and 3T MRI · Pulse sequences · Image analysis
+title: MRI Physicist and Research Scientist
+subtitle: Hyperpolarized ¹²⁹Xe lung MRI · Clinical imaging protocols · Image reconstruction · Quantitative image analysis
 affiliation: Center for Lung Analytics and Imaging Research (CLAIR), University of Alabama at Birmingham
 location: Birmingham, AL, USA
 email: riazhussain.phd@outlook.com
@@ -17,18 +17,18 @@ photoAlt: Portrait of Riaz Hussain
 
 # The CV PDF lives in the public/ folder. To update it, replace the file
 # (keep the same name, or change the name here too).
-cvFile: /Hussain_CV_simple.pdf
-cvUpdated: November 3, 2026
+cvFile: /Hussain_CV.pdf
+cvUpdated: December 2026
 
 # Used by search engines and LinkedIn/social link previews (keep ~150 characters).
-seoDescription: Riaz Hussain, PhD — MRI physicist and research scientist working on hyperpolarized ¹²⁹Xe lung MRI, low-field 0.55T and 3T Siemens MRI, pulse sequence development and image analysis.
+seoDescription: Riaz Hussain, PhD, MRI physicist and research scientist. Hyperpolarized ¹²⁹Xe lung MRI, clinical imaging protocols, image reconstruction and quantitative analysis.
 
 # Short list shown as "Core expertise" on the home page.
 expertise:
-  - Hyperpolarized ¹²⁹Xe lung MRI
-  - Low-field (0.55T) and 3T Siemens MRI
-  - Pulse sequence development
-  - Quantitative image analysis
+  - Hyperpolarized ¹²⁹Xe lung MRI, from dose production to analysis
+  - Clinical trial and multi-site study imaging protocols on Siemens scanners
+  - Image reconstruction (non-Cartesian, compressed sensing, B₁ and decay correction)
+  - Quantitative imaging biomarkers and reproducible Python and MATLAB pipelines
 
 links:
   linkedin: https://www.linkedin.com/in/riazhussain17/
@@ -37,11 +37,13 @@ links:
   github: https://github.com/rihus
 ---
 
-I am an MRI physicist who develops and validates imaging methods that measure how
-the lungs work. My focus is hyperpolarized ¹²⁹Xe lung MRI — from pulse sequence design
-and image reconstruction on 3T and low-field 0.55T Siemens scanners through to the
-quantitative analysis that turns images into clinically meaningful numbers, such as
-ventilation defect percentage in people with cystic fibrosis.
+I am an MRI physicist with more than 5 years of hands-on clinical and preclinical MRI
+(Siemens, Philips and Bruker) and a physics PhD in pulsed NMR. I run hyperpolarized
+xenon-129 (¹²⁹Xe) lung MRI on Siemens clinical scanners from dose production to analysis.
+I have set up imaging protocols for 2 clinical trials, and I am now setting up the MRI
+protocol for a multi-site study.
 
-I trained as a physicist in magnetic resonance and spin spectroscopy (PhD, University of
-Parma), and I am currently a Research Scientist at the University of Alabama at Birmingham.
+I build the reconstruction and quantitative analysis pipelines that turn lung images into
+reliable numbers, such as ventilation defect percentage, and I have published 25
+peer-reviewed journal articles. I am currently a Research Scientist at the University of
+Alabama at Birmingham.

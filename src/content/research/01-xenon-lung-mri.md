@@ -2,10 +2,6 @@
 title: Seeing how air moves in the lungs
 order: 1
 summary: Hyperpolarized xenon-129 MRI makes the air spaces of the lungs visible, showing which parts of the lung are — and are not — receiving fresh air.
-# Replace the placeholder with your own image in public/images/research/ and update the path.
-image: /images/research/placeholder-xenon.svg
-imageAlt: Placeholder for a hyperpolarized xenon-129 ventilation MRI image of the lungs
-imageCaption: Image placeholder — add an example ¹²⁹Xe ventilation image.
 ---
 
 Standard MRI is very good at imaging tissue that contains water, but the lungs are mostly

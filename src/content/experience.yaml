@@ -1,43 +1,52 @@
 # ─────────────────────────────────────────────────────────────
 # WORK EXPERIENCE  (newest first — the order here is the order on the page)
 # Each entry needs a unique "id". "highlights" is an optional list of bullet points.
+# Source: CV (December 2026).
 # ─────────────────────────────────────────────────────────────
 - id: uab
   role: Research Scientist
   organization: University of Alabama at Birmingham — Center for Lung Analytics and Imaging Research (CLAIR), Division of Pulmonary, Allergy and Critical Care Medicine
   location: Birmingham, AL, USA
-  start: "2026"
+  start: Jun 2026
   end: Present
-  highlights: []  # TODO: add 2–4 bullet points (responsibilities / achievements) — not listed in the CV
+  highlights:
+    - Scanned 15+ participants with hyperpolarized ¹²⁹Xe lung MRI (ventilation, diffusion-weighted and gas-exchange imaging) on Siemens clinical scanners, handling setup, scanner operation and data analysis.
+    - Set up 2 clinical trial protocols; now setting up the MRI protocol for STOP-PEDS, a multi-site study, covering acquisition, image reconstruction and an analysis pipeline for calibration, dynamic spectroscopy, ventilation, diffusion, gas exchange and PREFUL, with UTE to be added.
+    - Produce and quality-control ¹²⁹Xe doses on a Polarean polarizer, including validation testing of system performance.
+    - Quantify imaging data with vendor (XENOVIEW VDP) and open-source (XIPline) analysis software.
+    - Author SOPs for imaging and gas production; coordinate data use agreements for multi-site studies.
 
 - id: cchmc
   role: Research Fellow
-  organization: Cincinnati Children's Hospital Medical Center
+  organization: Cincinnati Children's Hospital Medical Center — Center for Pulmonary Imaging Research, Division of Pulmonary Medicine
   location: Cincinnati, OH, USA
-  start: "2022"
-  end: "2026"
-  highlights: []  # TODO: add bullet points — not listed in the CV
+  start: May 2022
+  end: Jun 2026
+  highlights:
+    - "Designed and optimized ¹²⁹Xe ventilation MRI protocols; implemented 2D-spiral acquisition (about 3 s versus about 10 s for the Cartesian protocol) with flip-angle (B₁) correction, which gave 17% higher Dice agreement with reader-segmented defects than N4 bias correction (Radiology: Cardiothoracic Imaging, 2025)."
+    - Built an end-to-end open-source Python pipeline with Git version control, from reconstruction and bias-field correction to ventilation defect and heterogeneity metrics; cut processing time 5-fold and made results reproducible across clinical studies in cystic fibrosis and healthy aging.
+    - Introduced mean-anchored generalized linear binning for ventilation defect percentage (VDP) and benchmarked it against reader segmentation and five automated methods, with r = 0.97 against readers and the highest Youden's index (about 0.75) (Academic Radiology, 2026).
+    - Tracked ventilation over time in people with cystic fibrosis on highly effective modulator therapy; ¹²⁹Xe MRI detected ongoing improvements with a cohort 10% the size needed by conventional spirometry (Annals of the American Thoracic Society, 2026).
+    - Co-developed XIPline, an open-source MATLAB application for ¹²⁹Xe MRI reconstruction, calibration, ventilation, diffusion and gas-exchange analysis, with documentation and validation; adopted by peers (Magnetic Resonance in Medicine, 2025).
+    - Developed Cartesian and non-Cartesian (spiral) ¹²⁹Xe and UTE lung MRI methods; supported research scanning and troubleshooting; mentored trainees; worked with chemists, engineers, pulmonologists and radiologists.
 
 - id: mario-negri
   role: Researcher
-  organization: Mario Negri Institute for Pharmacological Research
+  organization: Mario Negri Institute for Pharmacological Research — MRI Facility, Department of Neuroscience
   location: Milan, Italy
-  start: "2021"
-  end: "2022"
-  highlights: []  # TODO: add bullet points — not listed in the CV
+  start: Jan 2021
+  end: Apr 2022
+  highlights:
+    - Performed preclinical Bruker MRI in rodent models of traumatic brain injury, epilepsy and ischemia; optimized structural and diffusion protocols for SNR and motion robustness.
+    - Built Python and MATLAB analysis workflows (ParaVision export, ANTs, FSL, SPM, ImageJ, ITK-SNAP) for image registration and segmentation.
+    - Handled animal preparation, scanning and routine instrument maintenance; co-authored papers with pharmacology and neuroscience teams (Journal of Neurotrauma, 2023; NMR in Biomedicine, 2026).
 
 - id: pavia
-  role: Postdoctoral Researcher
-  organization: University of Pavia
+  role: Postdoctoral Research Fellow
+  organization: University of Pavia — Department of Physics
   location: Pavia, Italy
-  start: "2018"
-  end: "2020"
-  highlights: []  # TODO: add bullet points — not listed in the CV
-
-- id: pinstech
-  role: Research Scientist (Adjunct)
-  organization: Physics Division, PINSTECH
-  location: Islamabad, Pakistan
-  start: "2012"
-  end: "2015"
-  highlights: []  # TODO: add bullet points — not listed in the CV
+  start: Dec 2018
+  end: Nov 2020
+  highlights:
+    - Ran broadband solid-state NMR and zero-field NQR experiments end to end, from sample preparation and coil and pulse optimization to calibration and quantitative analysis.
+    - Maintained probes, MR instrumentation and cryogenic temperature control; built MATLAB analysis pipelines; published results (Physical Review B, 2021).

@@ -1,32 +1,35 @@
 # ─────────────────────────────────────────────────────────────
-# SOFTWARE PROJECTS
-#   repo:   leave empty ("") while the repository is private — the card then shows
-#           "Repository private / coming soon". Paste the GitHub URL when it is public.
+# PROJECTS
+#   repo:   GitHub URL. Leave empty ("") if there is no public repository.
+#   note:   optional text shown instead of the repository button when repo is empty
+#           (default: "Repository private / coming soon").
 #   status: optional short label shown on the card
-#   links:  optional extra links, e.g.  - { label: Docs, url: https://... }
-# TODO: the descriptions below are short placeholders based only on the project names —
-#       please review and expand them (what it does, who uses it, tech used).
+#   links:  optional extra links, e.g.  - { label: Paper, url: https://... }
+# Sources: CV (December 2026), each repository's README, PubMed.
 # ─────────────────────────────────────────────────────────────
-- id: pulseq-starter
-  name: Pulseq starter sequences
-  description: A set of starter MRI pulse sequences written with Pulseq, the open-source, vendor-neutral framework for programming MRI sequences — a starting point for building and testing new sequences.
-  tags: [Pulseq, Pulse sequences, MRI]
-  repo: ""  # TODO: add repository URL
+- id: xipline
+  name: XIPline, the ¹²⁹Xe Image Processing Pipeline
+  status: Co-developer · Published in Magnetic Resonance in Medicine (2025)
+  description: An open-source MATLAB application with a graphical interface for hyperpolarized ¹²⁹Xe MRI, covering reconstruction, calibration, ventilation, diffusion and gas-exchange analysis. I co-developed it, with documentation and validation, and it has been adopted by peers.
+  tags: [¹²⁹Xe MRI, MATLAB, Open source, Gas exchange, Ventilation]
+  repo: https://github.com/aboodbdaiwi/XIPline
+  links:
+    - { label: Paper, url: "https://doi.org/10.1002/mrm.30347" }
 
-- id: low-field-translator
-  name: Low-field protocol translator
-  description: A tool for translating MRI protocols to low-field (0.55T) scanners.
-  tags: [Low-field MRI, 0.55T, Protocols]
-  repo: ""  # TODO: add repository URL (private)
+- id: vdp-pipelines
+  name: Ventilation defect analysis pipelines
+  status: Author · Published in Academic Radiology (2026)
+  description: Open-source Python code for six methods of measuring ventilation defect percentage (VDP) from ¹²⁹Xe ventilation images in NIfTI format, including mean-anchored generalized linear binning, which I introduced and benchmarked against reader segmentation and five automated methods. It accepts uncorrected or N4-corrected images from Cartesian or spiral acquisitions, plus flip-angle-corrected images for spiral data, and ships with phantom example data. MIT licence.
+  tags: [Python, VDP, Quantitative imaging, Open source]
+  repo: https://github.com/rihus/VDP_Analysis_pipelines
+  links:
+    - { label: Paper, url: "https://doi.org/10.1016/j.acra.2025.10.044" }
+    - { label: mGLB analysis pipeline, url: "https://github.com/rihus/mGLB" }
 
-- id: xe-lab-ops
-  name: Xe lab operations app
-  description: An application supporting the day-to-day operations of a hyperpolarized ¹²⁹Xe MRI lab.
-  tags: [¹²⁹Xe MRI, Lab operations, App]
-  repo: ""  # TODO: add repository URL (private)
-
-- id: mri-montage
-  name: MRI montage tool
-  description: A tool for assembling MRI image slices into montage figures for review and presentation.
-  tags: [Image analysis, Visualization]
-  repo: ""  # TODO: add repository URL
+- id: stop-peds-protocol
+  name: STOP-PEDS multi-site MRI protocol
+  status: In progress at UAB
+  description: Setting up the MRI protocol for STOP-PEDS, a multi-site study, covering acquisition, image reconstruction and an analysis pipeline for ¹²⁹Xe calibration, dynamic spectroscopy, ventilation, diffusion and gas exchange, plus PREFUL proton imaging, with UTE to be added.
+  tags: [Clinical research, Multi-site protocol, ¹²⁹Xe MRI, PREFUL]
+  repo: ""
+  note: Study protocol, not a public repository

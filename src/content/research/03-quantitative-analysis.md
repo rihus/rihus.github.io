@@ -2,9 +2,6 @@
 title: Turning images into reliable numbers
 order: 3
 summary: Developing and comparing analysis methods that convert lung images into consistent, reproducible measurements for clinical research.
-image: /images/research/placeholder-analysis.svg
-imageAlt: Placeholder for a ventilation map with defect regions highlighted
-imageCaption: Image placeholder — add a ventilation defect map or analysis pipeline figure.
 ---
 
 A picture alone is hard to compare between patients, scanners or visits. A common summary

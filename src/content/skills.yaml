@@ -1,49 +1,82 @@
 # ─────────────────────────────────────────────────────────────
 # SKILLS  (groups appear in the order listed here; add/remove items freely)
-# Sources: CV "Technical Skills" section, the expertise listed for this site,
-# and methods from first-author publications.
+# Source: CVs (December 2026).
 # ─────────────────────────────────────────────────────────────
-- id: mri-physics
-  group: MRI physics & methods
+- id: systems
+  group: MRI systems
   items:
-    - Hyperpolarized ¹²⁹Xe lung MRI (ventilation imaging)
-    - Pulse sequence development
-    - Spiral and non-Cartesian acquisition
-    - Flip-angle and B₁-inhomogeneity correction
-    - Quantification of ventilation defect percentage (VDP)
-    - Low-field (0.55T) MRI
-    - NMR / NQR spectroscopy
-    # TODO: add any further methods you want listed (e.g. specific sequence types)
+    - Siemens MAGNETOM Prisma 3T (XA30)
+    - Siemens MAGNETOM Free.Max 0.55T
+    - Philips 3T
+    - Bruker 7T preclinical (ParaVision)
+    - Polarean ¹²⁹Xe polarizer (dose production and QC)
 
-- id: scanners
-  group: Scanners & experimental techniques
+- id: techniques
+  group: MRI techniques
   items:
-    - Siemens 3T MRI
-    - Siemens 0.55T (low-field) MRI
-    - Clinical and preclinical MRI
-    - NMR / NQR
-    - Muon spin spectroscopy (µSR)
-    - Neutron scattering
-    # TODO: add exact scanner models / software versions if you want them listed
+    - Hyperpolarized ¹²⁹Xe ventilation, diffusion-weighted (ADC) and gas-exchange imaging
+    - Calibration and dynamic spectroscopy
+    - PREFUL and ultrashort echo time (UTE) proton lung MRI
+    - Cartesian and non-Cartesian (spiral) acquisition
+    - Protocol design and optimization
+    - NMR and NQR
+
+- id: reconstruction
+  group: Image reconstruction
+  items:
+    - Non-Cartesian reconstruction
+    - Compressed sensing
+    - Keyhole reconstruction
+    - B₁-inhomogeneity (flip-angle) and signal-decay correction
+    - Bias-field (N4) correction
+
+- id: analysis
+  group: Image analysis
+  items:
+    - Quantitative imaging biomarkers
+    - Ventilation defect percentage (VDP)
+    - Segmentation and image registration
+    - DICOM and NIfTI workflows
+    - Quality control and reproducible pipelines
 
 - id: programming
   group: Programming
   items:
-    - Python
+    - Python (NumPy, SciPy, scikit-image, scikit-learn, TensorFlow, OpenCV, pydicom, NiBabel)
     - MATLAB
     - R
+    - Bash
+    - Git and GitHub
     - LaTeX
-    - Pulseq (vendor-neutral pulse sequence programming)  # from the Projects list; TODO: confirm wording
 
-- id: analysis
-  group: Image analysis tools
+- id: software
+  group: Analysis software
   items:
+    - XIPline
+    - XENOVIEW VDP
     - FSL
     - ANTs
-    - ITK-SNAP
     - SPM
+    - ITK-SNAP
+    - ImageJ
+
+- id: clinical
+  group: Clinical research and communication
+  items:
+    - Clinical trial imaging protocol setup
+    - SOP authoring
+    - Data use agreements for multi-site studies
+    - Clinical imaging data handling
+    - Cross-functional collaboration and mentoring
+    - Scientific writing
+
+- id: other-techniques
+  group: Other experimental techniques
+  items:
+    - Muon spin rotation (µSR)
+    - Inelastic neutron scattering
 
 - id: training
   group: Training
   items:
-    - Philips Pulse Programming Courses
+    - Philips pulse programming courses (SDM, PPE)

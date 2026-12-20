@@ -8,8 +8,8 @@ import { chromium } from 'playwright';
 import { fileURLToPath } from 'node:url';
 
 const NAME = 'Riaz Hussain, PhD';
-const TITLE = 'MRI Physicist / Research Scientist';
-const TAGLINE = 'Hyperpolarized ¹²⁹Xe lung MRI · Low-field 0.55T &amp; 3T MRI · Pulse sequences · Image analysis';
+const TITLE = 'MRI Physicist and Research Scientist';
+const TAGLINE = 'Hyperpolarized ¹²⁹Xe lung MRI · Clinical imaging protocols · Reconstruction and image analysis';
 const SITE_URL = 'rihus.github.io';
 
 const html = `<!doctype html><html><head><meta charset="utf-8"><style>

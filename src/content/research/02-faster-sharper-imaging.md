@@ -2,9 +2,6 @@
 title: Faster, sharper and more accurate lung images
 order: 2
 summary: Designing how the scanner collects and reconstructs data so that xenon images are quicker to acquire and more faithful to the true lung function.
-image: /images/research/placeholder-spiral.svg
-imageAlt: Placeholder for a comparison of spiral and conventional xenon MRI acquisitions
-imageCaption: Image placeholder — add a before/after or spiral acquisition example.
 ---
 
 The hyperpolarized signal is precious: it fades with every radio-frequency pulse and

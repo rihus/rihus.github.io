@@ -25,9 +25,9 @@ automatically within a minute or two (see the **Actions** tab for progress).
 | Journal articles | `src/content/publications.yaml` |
 | Talks and posters | `src/content/presentations.yaml` |
 | Research areas (one file per area) | `src/content/research/*.md` |
-| Software projects | `src/content/projects.yaml` |
+| Projects | `src/content/projects.yaml` |
 | Skills | `src/content/skills.yaml` |
-| CV PDF | `public/Hussain_CV_simple.pdf` |
+| CV PDF | `public/Hussain_CV.pdf` |
 
 ### A few rules for YAML files
 
@@ -66,18 +66,18 @@ gets a "Find article" link to a Google Scholar search instead.
 **Replace the photo.** Upload a square photo (at least 600×600 px) to `public/images/`, e.g.
 `public/images/riaz.jpg`. Then set `photo: /images/riaz.jpg` in `src/content/profile.md`.
 
-**Replace a research image.** Upload the image to `public/images/research/`, then change the
-`image:` (and `imageAlt:`) lines at the top of the research area's `.md` file. Landscape images
-(16:9) work best. Delete the `imageCaption:` line or change its text.
+**Add a research image.** Upload the image to `public/images/research/`, then add `image:`,
+`imageAlt:` and (optionally) `imageCaption:` lines at the top of the research area's `.md` file.
+Landscape images (16:9) work best.
 
 **Add a research area.** Copy one of the files in `src/content/research/`, rename it, and set
 `order:` to control its position.
 
 **Add a project repository link.** In `projects.yaml`, set
-`repo: https://github.com/rihus/your-repo`. While `repo` is empty (`""`), the card shows
-"Repository private / coming soon".
+`repo: https://github.com/rihus/your-repo`. While `repo` is empty (`""`), the card shows the
+`note:` text, or "Repository private / coming soon" if there is no note.
 
-**Update the CV.** Replace `public/Hussain_CV_simple.pdf` with the new PDF, keeping the same file
+**Update the CV.** Replace `public/Hussain_CV.pdf` with the new PDF, keeping the same file
 name, and update `cvUpdated:` in `profile.md`. If you use a different file name, also change
 `cvFile:`.
 
@@ -91,13 +91,9 @@ name, and update `cvUpdated:` in `profile.md`. If you use a different file name,
 
 ### Things still to fill in
 
-Search the repository for `TODO` to find every placeholder. In particular:
-
-- DOIs for the publications where the CV doesn't list one (`publications.yaml`)
-- Bullet points for each position (`experience.yaml`)
-- Project descriptions and repository links (`projects.yaml`)
-- Your photo and the research images
-- An optional sentence about low-field work and career goals (`about.md`, `research/05-…md`)
+- Your photo (`photo:` in `src/content/profile.md`)
+- Optional figures for the research areas: add `image:`, `imageAlt:` and `imageCaption:` lines to a
+  research area's `.md` file. Areas without an image are shown as text only.
 
 ---
 
